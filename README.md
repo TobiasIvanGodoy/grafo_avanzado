@@ -46,7 +46,7 @@ Los nodos representan unidades de conocimiento, como definiciones, propiedades, 
 
 ![Nodo contraído](bocetos/boceto_inicio.jpg)
 
-Cada nodo se representa mediante un círculo que contiene su identificador. Esta vista reduce la cantidad de información visible y facilita la exploración de la estructura general del grafo.
+Cada nodo se representa mediante un círculo coloreado según su categoria (definición, teorema, etc) que contiene su identificador. Esta vista reduce la cantidad de información visible y facilita la exploración de la estructura general del grafo.
 
 #### 2.2. Expansión individual
 
@@ -64,7 +64,7 @@ Cada nodo se representa mediante un círculo que contiene su identificador. Esta
 - Las aristas conectadas se ajustan a las nuevas dimensiones del nodo.
 - Los demás nodos conservan su estado.
 
-Esto permite consultar un concepto específico sin expandir todo el grafo.
+Esto permite consultar conceptos específicos sin expandir todo el grafo.
 
 ### 3. Modos de visualización
 
