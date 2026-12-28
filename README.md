@@ -20,6 +20,8 @@ Todas las definiciones, teoremas, observaciones, corolarios y ejemplos incluidos
 
 El proyecto no pretende reemplazar el material original, sino complementarlo mediante una representación visual de sus contenidos y relaciones, manteniendo las referencias correspondientes al apunte.
 
+Aclaración de autoría: Este proyecto es un desarrollo personal e independiente basado en las notas de clase de Natalia Accomazzo Scotti y Victoria Paternostro. Las autoras del material original no participaron en el desarrollo de esta herramienta ni son responsables de la selección, organización o representación de los contenidos y sus relaciones.
+
 ---
 
 ## Documentación del diseño de interfaz
