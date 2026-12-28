@@ -1,4 +1,4 @@
-const relaciones = [[0,1,"rel1"], [0,2,"rel2"], [2,3,"rel3"], [2,4,"rel4"]];
+const relaciones = [[0,1,"rel1"], [0,2,"rel2"], [2,3,"rel3"], [2,4,"rel4"], [1,5,"rel5"]];
 
 function actualizarPos() {
     for (const relacion of relaciones) {
@@ -35,7 +35,7 @@ function inicializarPos() {
 
 inicializarPos();
 
-for (let i=0; i<=4; i++)
+for (let i=0; i<=5; i++)
     {    
     const nodoPrueba = document.getElementById(`${i}`);
 
