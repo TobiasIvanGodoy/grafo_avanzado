@@ -1,0 +1,74 @@
+CAPÍTULO 1: SUPREMOS E ÍNFIMOS
+
+Definición 1.2 (Conjunto acotado superiormente).
+Sea A ⊆ ℝ un conjunto no vacío.
+Decimos que A es acotado superiormente si:
+∃ c ∈ ℝ : ∀ a ∈ A, a ≤ c.
+En ese caso, c se denomina cota superior de A.
+
+Definición 1.4 (Supremo).
+Sea A ⊆ ℝ un conjunto no vacío y acotado superiormente.
+Un número s ∈ ℝ es el supremo de A si:
+a) s es una cota superior de A.
+b) Para toda cota superior t de A, se cumple s ≤ t.
+Es decir, el supremo es la menor de las cotas superiores de A.
+Se denota: s = sup(A).
+
+Axioma de completitud.
+Todo conjunto A ⊆ ℝ no vacío y acotado superiormente tiene supremo en ℝ.
+
+Definición 1.8 (Máximo).
+Sea A ⊆ ℝ un conjunto no vacío y acotado superiormente.
+Si sup(A) ∈ A, entonces el supremo se denomina máximo de A.
+Se denota: máx(A) = sup(A).
+
+Proposición 1.10.
+Sea A ⊆ ℝ un conjunto no vacío y acotado superiormente.
+Si t ∈ A es una cota superior de A, entonces:
+t = sup(A) = máx(A).
+
+Teorema 1.11 (Principio de Arquímedes).
+Para todo x ∈ ℝ, existe n ∈ ℕ tal que:
+x ≤ n.
+Es decir, todo número real es menor o igual que algún número natural.
+
+Proposición 1.12 (Principio de Arquímedes 2).
+Para todo y ∈ ℝ con y > 0, existe n ∈ ℕ tal que:
+0 < 1/n < y.
+
+Definición 1.13 (Parte entera).
+Sea x ∈ ℝ.
+Se define la parte entera de x como el mayor número entero menor o igual que x.
+Formalmente, sea:
+Aₓ = {k ∈ ℤ : k ≤ x}.
+Entonces:
+[x] = máx(Aₓ).
+
+Proposición 1.14 (Densidad de ℚ).
+Sean x, y ∈ ℝ tales que x < y.
+Entonces existe q ∈ ℚ tal que:
+x < q < y.
+
+Proposición 1.16 (Equivalencia de supremo).
+Sea A ⊆ ℝ un conjunto no vacío y acotado superiormente.
+Entonces s = sup(A) si y solo si:
+a) s es una cota superior de A.
+b) Para todo ε > 0, existe a ∈ A tal que:
+s − ε < a ≤ s.
+
+Definición 1.17 (Conjunto acotado inferiormente).
+Sea A ⊆ ℝ un conjunto no vacío.
+Decimos que A es acotado inferiormente si:
+∃ c ∈ ℝ : ∀ a ∈ A, c ≤ a.
+En ese caso, c se denomina cota inferior de A.
+
+Definición 1.18 (Ínfimo).
+Sea A ⊆ ℝ un conjunto no vacío y acotado inferiormente.
+Un número i ∈ ℝ es el ínfimo de A si:
+a) i es una cota inferior de A.
+b) Para toda cota inferior t de A, se cumple t ≤ i.
+Es decir, el ínfimo es la mayor de las cotas inferiores de A.
+Se denota: i = inf(A).
+
+Teorema 1.20 (Completitud en términos de ínfimos).
+Todo conjunto A ⊆ ℝ no vacío y acotado inferiormente tiene ínfimo en ℝ.
