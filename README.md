@@ -99,7 +99,6 @@ Los filtros cumplen dos funciones:
 - **Acompañar el progreso de la cursada:** limitar la vista a los conceptos estudiados hasta una unidad determinada, de acuerdo con el cronograma.
 
 Así, es posible estudiar una parte del contenido sin perder de vista que forma parte de una estructura conceptual más amplia.
-<<<<<<< HEAD
 
 ## Procesamiento del contenido académico
 
@@ -162,5 +161,3 @@ El procesamiento del contenido se realiza progresivamente, siguiendo la organiza
 | 5. Funciones continuas | Pendiente | Pendiente |
 | 6. Compacidad | Pendiente | Pendiente |
 | 7. Sucesiones de funciones | Pendiente | Pendiente |
-=======
->>>>>>> 3df11964f980d8111011e3b294f2b3c575662773
