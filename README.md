@@ -155,7 +155,7 @@ El procesamiento del contenido se realiza progresivamente, siguiendo la organiza
 | Capítulo | Extracción | Normalización |
 |---|---|---|
 | 1. Supremos e ínfimos | Completada | Primera versión completada |
-| 2. Sucesiones | Pendiente | Pendiente |
+| 2. Sucesiones | Completada | Primera versión completada |
 | 3. Cardinalidad | Pendiente | Pendiente |
 | 4. Espacios métricos | Pendiente | Pendiente |
 | 5. Funciones continuas | Pendiente | Pendiente |

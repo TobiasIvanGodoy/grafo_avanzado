@@ -72,3 +72,92 @@ Se denota: i = inf(A).
 
 Teorema 1.20 (Completitud en términos de ínfimos).
 Todo conjunto A ⊆ ℝ no vacío y acotado inferiormente tiene ínfimo en ℝ.
+
+
+CAPÍTULO 2: SUCESIONES
+
+Definición 2.1 (Sucesiones).
+Una sucesión es una función a : ℕ → ℝ que asigna a cada número natural un único número real.
+Se denota:
+aₙ = a(n) ∈ ℝ, para el elemento correspondiente a n.
+(aₙ)ₙ, para referirse a la sucesión completa.
+
+Definición 2.3 (Convergencia de sucesiones).
+Sea (aₙ)ₙ una sucesión y L ∈ ℝ.
+Decimos que (aₙ)ₙ converge a L si:
+∀ ε > 0, ∃ n₀ ∈ ℕ : ∀ n ≥ n₀, |aₙ − L| < ε.
+Se denota: lím n→∞ aₙ = L, o bien aₙ → L.
+
+Definición 2.6 (Divergencia de sucesiones).
+Sea (aₙ)ₙ una sucesión.
+
+Decimos que (aₙ)ₙ diverge a +∞ si:
+∀ M > 0, ∃ n₀ ∈ ℕ : ∀ n ≥ n₀, aₙ > M.
+Se denota: lím n→∞ aₙ = +∞, o bien aₙ → +∞.
+
+Decimos que (aₙ)ₙ diverge a −∞ si:
+∀ M > 0, ∃ n₀ ∈ ℕ : ∀ n ≥ n₀, aₙ < −M.
+Se denota: lím n→∞ aₙ = −∞, o bien aₙ → −∞.
+
+Decimos que (aₙ)ₙ diverge si no converge a ningún límite real ni diverge a +∞ o −∞.
+
+Proposición 2.8 (Unicidad del límite).
+Sea (aₙ)ₙ una sucesión real.
+Si aₙ → L₁ y aₙ → L₂, con L₁, L₂ ∈ ℝ, entonces:
+L₁ = L₂.
+Es decir, el límite de una sucesión convergente es único.
+
+Proposición 2.9 (Álgebra de límites).
+Sean (aₙ)ₙ y (bₙ)ₙ sucesiones reales tales que:
+lím n→∞ aₙ = a y lím n→∞ bₙ = b, con a, b ∈ ℝ.
+
+Entonces:
+a) Para todo c ∈ ℝ, lím n→∞ (c · aₙ) = c · a.
+b) lím n→∞ (aₙ + bₙ) = a + b.
+c) lím n→∞ (aₙ · bₙ) = a · b.
+d) Si b ≠ 0, entonces lím n→∞ (aₙ/bₙ) = a/b.
+e) Si existe n₀ ∈ ℕ tal que aₙ ≤ bₙ para todo n ≥ n₀, entonces a ≤ b.
+
+Definición 2.11 (Sucesión acotada).
+Sea (aₙ)ₙ una sucesión real.
+Decimos que (aₙ)ₙ está acotada si el conjunto {aₙ : n ∈ ℕ} está acotado.
+Equivalentemente, si:
+∃ M > 0 : ∀ n ∈ ℕ, |aₙ| ≤ M.
+
+Proposición 2.12.
+Sea (aₙ)ₙ una sucesión real.
+Si lím n→∞ aₙ = L, con L ∈ ℝ, entonces (aₙ)ₙ está acotada.
+
+Definición 2.15 (Sucesión monótona).
+Sea (aₙ)ₙ una sucesión real.
+
+Decimos que (aₙ)ₙ es monótona creciente si:
+∃ n₀ ∈ ℕ : ∀ n ≥ n₀, aₙ ≤ aₙ₊₁.
+
+Decimos que (aₙ)ₙ es monótona decreciente si:
+∃ n₀ ∈ ℕ : ∀ n ≥ n₀, aₙ ≥ aₙ₊₁.
+
+Proposición 2.16 (Convergencia de sucesiones monótonas).
+Sea (aₙ)ₙ una sucesión monótona creciente y acotada.
+Entonces (aₙ)ₙ es convergente.
+Más aún:
+lím n→∞ aₙ = sup{aₙ : n ∈ ℕ}.
+
+Proposición 2.18 (Equivalencia del supremo 2).
+Sea A ⊆ ℝ un conjunto no vacío y acotado superiormente.
+Entonces s = sup(A) si y solo si:
+a) s es una cota superior de A.
+b) Existe una sucesión (aₙ)ₙ con aₙ ∈ A para todo n ∈ ℕ, tal que:
+lím n→∞ aₙ = s.
+
+Definición 2.21 (Subsucesión).
+Sea (aₙ)ₙ una sucesión real.
+Una subsucesión de (aₙ)ₙ es una sucesión de la forma (aₙₖ)ₖ, donde (nₖ)ₖ es una sucesión de números naturales estrictamente creciente.
+Es decir:
+n₁ < n₂ < n₃ < ...
+
+Proposición 2.23 (Convergencia de subsucesiones).
+Sea (aₙ)ₙ una sucesión real.
+Si lím n→∞ aₙ = L, con L ∈ ℝ, entonces toda subsucesión (aₙₖ)ₖ converge a L.
+Es decir:
+lím k→∞ aₙₖ = L.
