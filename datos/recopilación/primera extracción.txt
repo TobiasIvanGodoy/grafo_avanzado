@@ -161,3 +161,61 @@ Sea (aₙ)ₙ una sucesión real.
 Si lím n→∞ aₙ = L, con L ∈ ℝ, entonces toda subsucesión (aₙₖ)ₖ converge a L.
 Es decir:
 lím k→∞ aₙₖ = L.
+
+CAPÍTULO 2.5: SERIES
+
+Definición 2.25 (Serie y sumas parciales).
+Sea (aₙ)ₙ una sucesión de números reales.
+Definimos la sucesión de sumas parciales (Sₙ)ₙ asociada a (aₙ)ₙ como:
+Sₙ = ∑ₖ₌₁ⁿ aₖ = a₁ + a₂ + ⋯ + aₙ.
+
+Decimos que la serie ∑ₙ₌₁^∞ aₙ converge si la sucesión de sumas parciales (Sₙ)ₙ converge.
+En ese caso, definimos:
+∑ₙ₌₁^∞ aₙ = lím n→∞ Sₙ ∈ ℝ.
+
+Si (Sₙ)ₙ diverge a +∞ o −∞, decimos que la serie diverge a +∞ o −∞, respectivamente.
+En cualquier otro caso, decimos que la serie no converge.
+
+Proposición 2.27 (Condición necesaria de convergencia).
+Sea ∑ₙ₌₁^∞ aₙ una serie de números reales.
+Si ∑ₙ₌₁^∞ aₙ converge, entonces:
+lím n→∞ aₙ = 0.
+
+Definición 2.29 (Serie geométrica).
+Sea r ∈ ℝ.
+Se define la serie geométrica de razón r como:
+∑ₙ₌₀^∞ rⁿ = 1 + r + r² + r³ + ⋯
+
+Proposición 2.30 (Convergencia de la serie geométrica).
+Sea r ∈ ℝ.
+La serie geométrica ∑ₙ₌₀^∞ rⁿ converge si y solo si:
+|r| < 1.
+
+En ese caso:
+∑ₙ₌₀^∞ rⁿ = 1/(1 − r).
+
+Proposición 2.32 (Álgebra de series).
+Sean ∑ₙ₌₁^∞ aₙ y ∑ₙ₌₁^∞ bₙ series convergentes tales que:
+∑ₙ₌₁^∞ aₙ = A y ∑ₙ₌₁^∞ bₙ = B.
+
+Entonces, para todo c ∈ ℝ:
+a) ∑ₙ₌₁^∞ (aₙ + bₙ) = A + B.
+b) ∑ₙ₌₁^∞ (c · aₙ) = c · A.
+
+Proposición 2.34 (Criterio de comparación).
+Sean ∑ₙ₌₁^∞ aₙ y ∑ₙ₌₁^∞ bₙ series de números reales.
+
+Supongamos que existe n₀ ∈ ℕ tal que:
+0 ≤ aₙ ≤ bₙ, ∀ n ≥ n₀.
+
+Entonces:
+a) Si ∑ₙ₌₁^∞ bₙ converge, entonces ∑ₙ₌₁^∞ aₙ converge.
+b) Si ∑ₙ₌₁^∞ aₙ diverge, entonces ∑ₙ₌₁^∞ bₙ diverge.
+
+Proposición 2.35 (Criterio de comparación por cociente).
+Sean (aₙ)ₙ y (bₙ)ₙ sucesiones de términos positivos tales que:
+lím n→∞ (aₙ/bₙ) = L, con 0 < L < +∞.
+
+Entonces:
+∑ₙ₌₁^∞ aₙ converge si y solo si ∑ₙ₌₁^∞ bₙ converge.
+
