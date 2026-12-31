@@ -219,3 +219,628 @@ lím n→∞ (aₙ/bₙ) = L, con 0 < L < +∞.
 Entonces:
 ∑ₙ₌₁^∞ aₙ converge si y solo si ∑ₙ₌₁^∞ bₙ converge.
 
+CAPÍTULO 3: CARDINALIDAD
+
+Definición 3.1 (Conjuntos coordinables).
+Sean X, Y dos conjuntos.
+Decimos que X e Y son coordinables si existe una función biyectiva f : X → Y.
+En ese caso, se denota: X ∼ Y.
+
+Proposición 3.2 (Relación de equivalencia).
+La relación de coordinabilidad ∼ es una relación de equivalencia.
+
+Definición 3.6 (Cardinal de un conjunto).
+Sea X un conjunto.
+Se define el cardinal de X como la clase de equivalencia de los conjuntos coordinables con X.
+Se denota:
+#X = card(X) := {Y : X ∼ Y}.
+
+Definición 3.7 (Clasificación de conjuntos).
+Sea A un conjunto.
+
+Decimos que A es finito si:
+a) A = ∅, o bien
+b) Existe n ∈ ℕ y una función biyectiva f : {1, 2, ..., n} → A.
+En ese caso, #A = n.
+
+Decimos que A es infinito si no es finito.
+Es decir, A no es coordinable con ningún conjunto finito.
+
+Decimos que A es numerable si existe una función biyectiva f : ℕ → A.
+En ese caso, #A = ℵ₀.
+
+Decimos que A es a lo sumo numerable (o contable) si es finito o numerable.
+
+Teorema 3.9 (No numerabilidad de ℝ).
+El conjunto de los números reales ℝ no es numerable.
+
+Definición 3.11 (Orden entre cardinales).
+Sean A, B dos conjuntos.
+
+Decimos que #A ≤ #B si existe una función inyectiva f : A → B.
+
+Decimos que #A < #B si:
+a) #A ≤ #B.
+b) #A ≠ #B.
+
+Es decir, existe una función inyectiva de A en B, pero no existe ninguna función biyectiva entre ambos conjuntos.
+
+Teorema 3.14 (Cantor-Schröder-Bernstein).
+Sean A, B dos conjuntos.
+Si existen funciones inyectivas f : A → B y g : B → A, entonces existe una función biyectiva h : A → B.
+
+Equivalentemente:
+Si #A ≤ #B y #B ≤ #A, entonces #A = #B.
+
+Proposición 3.17 (Unión numerable de conjuntos numerables).
+Sea (Aₙ)ₙ una sucesión de conjuntos numerables.
+Entonces ⋃ₙ∈ℕ Aₙ es numerable.
+
+Proposición 3.18 (Subconjuntos de conjuntos numerables).
+Sea A un conjunto numerable.
+Si B ⊆ A y B ≠ ∅, entonces B es a lo sumo numerable.
+
+Proposición 3.19 (Subconjuntos numerables de conjuntos infinitos).
+Sea A un conjunto infinito.
+Entonces existe B ⊆ A tal que B es numerable.
+
+Definición 3.20 (Conjunto de partes).
+Sea A un conjunto.
+Se define el conjunto de partes de A como el conjunto de todos los subconjuntos de A.
+Se denota:
+P(A) = {B : B ⊆ A}.
+
+Teorema 3.22 (Teorema de Cantor).
+Sea A un conjunto.
+Entonces:
+#A < #P(A).
+
+Proposición 3.24 (Cardinalidad del continuo).
+El conjunto de partes de ℕ y el conjunto ℝ tienen el mismo cardinal.
+Es decir:
+#P(ℕ) = #ℝ = 𝔠.
+
+CAPÍTULO 4: ESPACIOS MÉTRICOS
+
+Definición 4.1 (Métrica).
+Sea M un conjunto.
+Una métrica sobre M es una función d : M × M → ℝ que satisface las siguientes propiedades:
+
+a) No negatividad: ∀ x, y ∈ M, d(x,y) ≥ 0.
+b) Identidad: ∀ x, y ∈ M, d(x,y) = 0 ⇔ x = y.
+c) Simetría: ∀ x, y ∈ M, d(x,y) = d(y,x).
+d) Desigualdad triangular: ∀ x, y, z ∈ M, d(x,z) ≤ d(x,y) + d(y,z).
+
+El par (M,d) se denomina espacio métrico.
+
+
+Definición 4.5 (Bolas y esferas).
+Sea (M,d) un espacio métrico, x₀ ∈ M y r > 0.
+
+Se definen los siguientes conjuntos:
+
+a) Bola abierta:
+B(x₀,r) = {y ∈ M : d(x₀,y) < r}.
+
+b) Bola cerrada:
+B[x₀,r] = {y ∈ M : d(x₀,y) ≤ r}.
+
+c) Esfera:
+S(x₀,r) = {y ∈ M : d(x₀,y) = r}.
+
+
+Definición 4.8 (Conjunto acotado y diámetro).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que E es acotado si:
+∃ C > 0 : ∀ x, y ∈ E, d(x,y) ≤ C.
+
+Si E es acotado y no vacío, se define su diámetro como:
+diam(E) = sup{d(x,y) : x, y ∈ E}.
+
+
+Definición 4.11 (Punto interior e interior).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que x ∈ E es un punto interior de E si:
+∃ r > 0 : B(x,r) ⊆ E.
+
+Se define el interior de E como el conjunto de todos sus puntos interiores.
+
+Se denota:
+E° = {x ∈ E : ∃ r > 0, B(x,r) ⊆ E}.
+
+
+Definición 4.14 (Conjunto abierto).
+Sea (M,d) un espacio métrico y A ⊆ M.
+
+Decimos que A es abierto si:
+A = A°.
+
+
+Teorema 4.17 (Unión arbitraria de abiertos).
+Sea (M,d) un espacio métrico y {Aᵢ}ᵢ∈I una familia de conjuntos abiertos.
+
+Entonces:
+⋃ᵢ∈I Aᵢ es abierto.
+
+
+Teorema 4.18 (Intersección finita de abiertos).
+Sea (M,d) un espacio métrico y A₁, ..., Aₙ conjuntos abiertos.
+
+Entonces:
+⋂ᵢ₌₁ⁿ Aᵢ es abierto.
+
+
+Proposición 4.21.
+Sea (M,d) un espacio métrico, E ⊆ M y A ⊆ E.
+
+Si A es abierto, entonces:
+A ⊆ E°.
+
+
+Corolario 4.22 (El interior es abierto).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Entonces E° es abierto.
+
+
+Definición 4.23 (Punto de adherencia y clausura).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que x ∈ M es un punto de adherencia de E si:
+∀ r > 0, B(x,r) ∩ E ≠ ∅.
+
+Se define la clausura de E como el conjunto de todos sus puntos de adherencia.
+
+Se denota:
+⁻E⁻ = {x ∈ M : ∀ r > 0, B(x,r) ∩ E ≠ ∅}.
+
+
+Definición 4.28 (Conjunto cerrado).
+Sea (M,d) un espacio métrico y F ⊆ M.
+
+Decimos que F es cerrado si:
+⁻F⁻ = F.
+
+
+Teorema 4.30 (Caracterización de conjuntos cerrados).
+Sea (M,d) un espacio métrico y F ⊆ M.
+
+Entonces F es cerrado si y solo si su complemento Fᶜ es abierto.
+
+
+Teorema 4.32 (Operaciones con conjuntos cerrados).
+Sea (M,d) un espacio métrico.
+
+Entonces:
+
+a) Intersección arbitraria:
+Si {Fᵢ}ᵢ∈I es una familia de conjuntos cerrados, entonces:
+⋂ᵢ∈I Fᵢ es cerrado.
+
+b) Unión finita:
+Si F₁, ..., Fₙ son conjuntos cerrados, entonces:
+⋃ᵢ₌₁ⁿ Fᵢ es cerrado.
+
+
+Definición 4.34 (Punto de acumulación y conjunto derivado).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que x ∈ M es un punto de acumulación de E si:
+∀ r > 0, ∃ y ∈ B(x,r) ∩ E : y ≠ x.
+
+Se define el conjunto derivado de E como el conjunto de todos sus puntos de acumulación.
+
+Se denota:
+E′ = {x ∈ M : ∀ r > 0, ∃ y ∈ B(x,r) ∩ E, y ≠ x}.
+
+
+Proposición 4.37 (Caracterización de la clausura).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Entonces:
+⁻E⁻ = E ∪ E′.
+
+
+Corolario 4.38 (Caracterización de conjuntos cerrados).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Entonces E es cerrado si y solo si:
+E′ ⊆ E.
+
+Es decir, un conjunto es cerrado si y solo si contiene todos sus puntos de acumulación.
+
+
+Definición 4.39 (Punto de frontera y frontera).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que x ∈ M es un punto de frontera de E si:
+∀ r > 0, B(x,r) ∩ E ≠ ∅ y B(x,r) ∩ Eᶜ ≠ ∅.
+
+Se define la frontera de E como el conjunto de todos sus puntos de frontera.
+
+Se denota:
+∂E = {x ∈ M : ∀ r > 0, B(x,r) ∩ E ≠ ∅ y B(x,r) ∩ Eᶜ ≠ ∅}.
+
+
+Proposición 4.41 (Caracterización de la clausura mediante la frontera).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Entonces:
+⁻E⁻ = E ∪ ∂E.
+
+
+Definición 4.43 (Punto aislado).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que x ∈ E es un punto aislado de E si:
+∃ r > 0 : B(x,r) ∩ E = {x}.
+
+
+Definición 4.45 (Métricas equivalentes).
+Sea M un conjunto y d₁, d₂ dos métricas sobre M.
+
+Decimos que d₁ y d₂ son equivalentes si:
+∀ x ∈ M, ∀ r > 0, ∃ r₁, r₂ > 0 tales que:
+
+B_d₁(x,r₁) ⊆ B_d₂(x,r).
+B_d₂(x,r₂) ⊆ B_d₁(x,r).
+
+
+Proposición 4.47 (Condición suficiente de equivalencia de métricas).
+Sea M un conjunto con dos métricas d₁ y d₂.
+
+Si existen constantes C₁, C₂ > 0 tales que:
+C₁ · d₁(x,y) ≤ d₂(x,y) ≤ C₂ · d₁(x,y), ∀ x, y ∈ M.
+
+Entonces d₁ y d₂ son equivalentes.
+
+
+Proposición 4.49 (Abiertos en métricas equivalentes).
+Sea M un conjunto con dos métricas equivalentes d₁ y d₂, y A ⊆ M.
+
+Entonces A es abierto respecto de d₁ si y solo si es abierto respecto de d₂.
+
+
+Definición 4.51 (Sucesiones en espacios métricos).
+Sea (M,d) un espacio métrico.
+
+Una sucesión en M es una función f : ℕ → M.
+
+Se denota:
+xₙ = f(n) ∈ M, para el elemento correspondiente a n.
+(xₙ)ₙ, para referirse a la sucesión completa.
+
+Decimos que (xₙ)ₙ converge a x ∈ M si:
+∀ ε > 0, ∃ n₀ ∈ ℕ : ∀ n ≥ n₀, d(xₙ,x) < ε.
+
+Se denota:
+lím n→∞ xₙ = x, o bien xₙ → x.
+
+
+Proposición 4.55 (Convergencia en métricas equivalentes).
+Sea M un conjunto con dos métricas equivalentes d₁ y d₂, y (xₙ)ₙ una sucesión en M.
+
+Entonces:
+xₙ → x respecto de d₁ ⇔ xₙ → x respecto de d₂.
+
+
+Proposición 4.57 (Caracterización secuencial de la clausura y el conjunto derivado).
+Sea (M,d) un espacio métrico, E ⊆ M y x ∈ M.
+
+Entonces:
+
+a) Caracterización de la clausura:
+x ∈ ⁻E⁻ si y solo si existe una sucesión (xₙ)ₙ en E tal que:
+lím n→∞ xₙ = x.
+
+b) Caracterización del conjunto derivado:
+x ∈ E′ si y solo si existe una sucesión (xₙ)ₙ en E tal que:
+∀ n ∈ ℕ, xₙ ≠ x.
+lím n→∞ xₙ = x.
+
+Además, la sucesión puede elegirse de manera que todos sus términos sean distintos entre sí y distintos de x.
+
+
+Corolario 4.58 (Caracterización secuencial de conjuntos cerrados).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Entonces E es cerrado si y solo si toda sucesión (xₙ)ₙ en E que converge a x ∈ M satisface:
+x ∈ E.
+
+
+Definición 4.60 (Sucesión acotada).
+Sea (M,d) un espacio métrico y (xₙ)ₙ una sucesión en M.
+
+Decimos que (xₙ)ₙ es acotada si el conjunto de sus términos:
+A = {xₙ : n ∈ ℕ}
+es acotado.
+
+
+Definición 4.63 (Sucesión de Cauchy).
+Sea (M,d) un espacio métrico y (xₙ)ₙ una sucesión en M.
+
+Decimos que (xₙ)ₙ es una sucesión de Cauchy si:
+∀ ε > 0, ∃ n₀ ∈ ℕ : ∀ n, m ≥ n₀, d(xₙ,xₘ) < ε.
+
+
+Teorema 4.67 (Propiedades de las sucesiones de Cauchy).
+Sea (M,d) un espacio métrico y (xₙ)ₙ una sucesión en M.
+
+Entonces:
+
+a) Si (xₙ)ₙ es de Cauchy, entonces es acotada.
+
+b) Si (xₙ)ₙ es convergente, entonces es de Cauchy.
+
+c) Si (xₙ)ₙ es de Cauchy y tiene una subsucesión convergente, entonces (xₙ)ₙ es convergente.
+
+
+Definición 4.68 (Espacio métrico completo).
+Sea (M,d) un espacio métrico.
+
+Decimos que M es completo si toda sucesión de Cauchy en M converge a un punto de M.
+
+
+Teorema 4.70 (Completitud de ℝ).
+El espacio métrico (ℝ, |·|) es completo.
+
+
+Corolario 4.71 (Completitud de ℝⁿ).
+El espacio métrico (ℝⁿ, d∞) es completo.
+
+CAPÍTULO 5: FUNCIONES CONTINUAS
+
+Definición 5.1 (Imagen y preimagen).
+Sea f : M → N una función, A ⊆ M y B ⊆ N.
+
+Se definen los siguientes conjuntos:
+
+a) Imagen de A:
+f(A) = {f(x) ∈ N : x ∈ A}.
+
+b) Preimagen de B:
+f⁻¹(B) = {x ∈ M : f(x) ∈ B}.
+
+
+Definición 5.4 (Continuidad).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es continua en x ∈ M si:
+∀ ε > 0, ∃ δ > 0 : ∀ y ∈ M, d(x,y) < δ ⇒ d′(f(x),f(y)) < ε.
+
+Equivalentemente:
+∀ ε > 0, ∃ δ > 0 : f(B(x,δ)) ⊆ B(f(x),ε).
+
+Decimos que f es continua en M si es continua en todo x ∈ M.
+
+
+Teorema 5.7 (Caracterización secuencial de la continuidad).
+Sean (M,d) y (N,d′) dos espacios métricos, f : M → N una función y x ∈ M.
+
+Entonces f es continua en x si y solo si, para toda sucesión (xₙ)ₙ en M tal que:
+lím n→∞ xₙ = x,
+
+se cumple:
+lím n→∞ f(xₙ) = f(x).
+
+
+Teorema 5.9 (Caracterización de la continuidad mediante abiertos).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Entonces f es continua si y solo si la preimagen de todo conjunto abierto de N es abierta en M.
+
+Es decir:
+∀ A ⊆ N abierto, f⁻¹(A) es abierto en M.
+
+
+Teorema 5.10 (Caracterización de la continuidad mediante cerrados).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Entonces f es continua si y solo si la preimagen de todo conjunto cerrado de N es cerrada en M.
+
+Es decir:
+∀ F ⊆ N cerrado, f⁻¹(F) es cerrado en M.
+
+
+Teorema 5.14 (Caracterización de la continuidad mediante clausuras).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Entonces f es continua si y solo si:
+f(⁻E⁻) ⊆ ⁻f(E)⁻, ∀ E ⊆ M.
+
+Donde ⁻E⁻ representa la clausura de E en M y ⁻f(E)⁻ representa la clausura de f(E) en N.
+
+
+Definición 5.15 (Continuidad uniforme).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es uniformemente continua si:
+∀ ε > 0, ∃ δ > 0 : ∀ x, y ∈ M, d(x,y) < δ ⇒ d′(f(x),f(y)) < ε.
+
+Equivalentemente:
+∀ ε > 0, ∃ δ > 0 : ∀ x ∈ M, f(B(x,δ)) ⊆ B(f(x),ε).
+
+
+Proposición 5.19 (Caracterización secuencial de la continuidad uniforme).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Entonces f es uniformemente continua si y solo si, para todo par de sucesiones (xₙ)ₙ e (yₙ)ₙ en M tales que:
+lím n→∞ d(xₙ,yₙ) = 0,
+
+se cumple:
+lím n→∞ d′(f(xₙ),f(yₙ)) = 0.
+
+
+Definición 5.21 (Conjunto denso).
+Sea (M,d) un espacio métrico y E ⊆ M.
+
+Decimos que E es denso en M si:
+⁻E⁻ = M.
+
+
+Teorema 5.23 (Extensión de funciones uniformemente continuas).
+Sean (M,d) y (N,d′) dos espacios métricos tales que:
+
+a) E ⊆ M es denso en M.
+b) (N,d′) es completo.
+c) f : E → N es uniformemente continua.
+
+Entonces existe una función f̃ : M → N uniformemente continua tal que:
+f̃|ₑ = f.
+
+Es decir:
+f̃(x) = f(x), ∀ x ∈ E.
+
+
+Definición 5.25 (Función Lipschitz).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es Lipschitz de constante C ≥ 0 si:
+d′(f(x),f(y)) ≤ C · d(x,y), ∀ x, y ∈ M.
+
+
+Definición 5.30 (Homeomorfismo).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es un homeomorfismo si:
+
+a) f es continua.
+b) f es biyectiva.
+c) f⁻¹ : N → M es continua.
+
+Si existe un homeomorfismo f : M → N, decimos que M y N son espacios homeomorfos.
+
+
+Definición 5.34 (Isometría).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es una isometría si:
+d′(f(x),f(y)) = d(x,y), ∀ x, y ∈ M.
+
+CAPÍTULO 6: COMPACIDAD Y PUNTO FIJO
+
+Definición 6.1 (Conjunto compacto).
+Sea (M,d) un espacio métrico y K ⊆ M.
+
+Decimos que K es compacto si para toda sucesión (xₙ)ₙ en K existe una subsucesión (xₙₖ)ₖ y un punto x ∈ K tales que:
+lím k→∞ xₙₖ = x.
+
+
+Proposición 6.3 (Propiedades de los conjuntos compactos).
+Sea (M,d) un espacio métrico y K ⊆ M un conjunto compacto.
+
+Entonces K es cerrado y acotado.
+
+
+Teorema 6.6 (Heine-Borel).
+Sea K ⊆ ℝᵐ un conjunto cerrado y acotado respecto de la métrica d₂.
+
+Entonces K es compacto.
+
+
+Proposición 6.9 (Operaciones con conjuntos compactos).
+Sea (M,d) un espacio métrico.
+
+Entonces:
+
+a) Unión finita:
+Si K₁, ..., Kₘ son conjuntos compactos, entonces:
+⋃ᵢ₌₁ᵐ Kᵢ es compacto.
+
+b) Intersección arbitraria:
+Si {Kᵢ}ᵢ∈I es una familia no vacía de conjuntos compactos, entonces:
+⋂ᵢ∈I Kᵢ es compacto.
+
+
+Proposición 6.11 (Completitud de espacios compactos).
+Sea (M,d) un espacio métrico compacto.
+
+Entonces M es completo.
+
+
+Definición 6.12 (Cubrimiento por abiertos y subcubrimiento).
+Sea (M,d) un espacio métrico y K ⊆ M.
+
+Decimos que {Uᵢ}ᵢ∈I es un cubrimiento por abiertos de K si:
+
+a) Uᵢ es abierto en M, ∀ i ∈ I.
+b) K ⊆ ⋃ᵢ∈I Uᵢ.
+
+Un subcubrimiento es una subfamilia {Uᵢ}ᵢ∈J, con J ⊆ I, que continúa cubriendo K.
+
+Es decir:
+K ⊆ ⋃ᵢ∈J Uᵢ.
+
+
+Teorema 6.14 (Caracterizaciones de la compacidad).
+Sea (M,d) un espacio métrico y K ⊆ M.
+
+Entonces son equivalentes:
+
+a) K es compacto.
+
+b) Todo subconjunto infinito de K tiene al menos un punto de acumulación en K.
+
+c) Todo cubrimiento por abiertos de K admite un subcubrimiento finito.
+
+
+Teorema 6.15 (Imagen continua de un compacto).
+Sean (M,d) y (N,d′) dos espacios métricos, f : M → N una función continua y K ⊆ M un conjunto compacto.
+
+Entonces f(K) es compacto en N.
+
+
+Corolario 6.17 (Existencia de máximos y mínimos).
+Sea (M,d) un espacio métrico, K ⊆ M un conjunto compacto no vacío y f : K → ℝ una función continua.
+
+Entonces f alcanza su máximo y su mínimo.
+
+Es decir:
+∃ xₘ, xₘᵢₙ ∈ K tales que:
+f(xₘᵢₙ) ≤ f(x) ≤ f(xₘ), ∀ x ∈ K.
+
+
+Teorema 6.18 (Continuidad uniforme en compactos).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función continua.
+
+Si M es compacto, entonces f es uniformemente continua.
+
+
+Definición 6.21 (Punto fijo).
+Sea (M,d) un espacio métrico y f : M → M una función.
+
+Decimos que x₀ ∈ M es un punto fijo de f si:
+f(x₀) = x₀.
+
+
+Definición 6.23 (Contracción).
+Sean (M,d) y (N,d′) dos espacios métricos y f : M → N una función.
+
+Decimos que f es una contracción si existe una constante α tal que:
+0 < α < 1,
+
+y se cumple:
+d′(f(x),f(y)) ≤ α · d(x,y), ∀ x, y ∈ M.
+
+
+Teorema 6.26 (Teorema del punto fijo de Banach).
+Sea (M,d) un espacio métrico completo y f : M → M una contracción.
+
+Entonces f tiene un único punto fijo.
+
+Es decir:
+∃! x₀ ∈ M : f(x₀) = x₀.
+
+
+Teorema 6.28 (Punto fijo en espacios compactos).
+Sea (M,d) un espacio métrico compacto y f : M → M una función continua.
+
+Supongamos que:
+d(f(x),f(y)) < d(x,y), ∀ x, y ∈ M con x ≠ y.
+
+Entonces f tiene un único punto fijo.
+
+Es decir:
+∃! x₀ ∈ M : f(x₀) = x₀.

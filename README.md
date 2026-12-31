@@ -156,8 +156,9 @@ El procesamiento del contenido se realiza progresivamente, siguiendo la organiza
 |---|---|---|
 | 1. Supremos e ínfimos | Completada | Primera versión completada |
 | 2. Sucesiones | Completada | Primera versión completada |
-| 3. Cardinalidad | Pendiente | Pendiente |
-| 4. Espacios métricos | Pendiente | Pendiente |
-| 5. Funciones continuas | Pendiente | Pendiente |
-| 6. Compacidad | Pendiente | Pendiente |
+| 3. Cardinalidad | Completada | Primera versión completada |
+| 4. Espacios métricos | Completada | Primera versión completada |
+| 5. Funciones continuas | Completada | Primera versión completada |
+| 6. Compacidad | Completada | Primera versión completada |
+| 7. Espacios normados | Pendiente | Pendiente |
 | 7. Sucesiones de funciones | Pendiente | Pendiente |
